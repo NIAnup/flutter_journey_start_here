@@ -1,0 +1,27 @@
+p{
+    color: aqua;
+}
+
+.a{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 23;
+}
+
+button{
+    height: 30px;
+    width: 200px;
+    background-color: blueviolet;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 20px;
+}
+
+button:hover{
+    background-color: chartreuse;
+    height: 40px;
+    width: 300px;
+    font-weight: bold;
+    box-shadow: palegoldenrod;
+    
+}
